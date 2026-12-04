@@ -1,0 +1,27 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="220" rx="12" fill="#0D1117"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="11.25" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Subtle vertical architectural rule -->
+  <line x1="860" y1="36" x2="860" y2="184" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Left: Name + crisp one-liner -->
+  <text x="56" y="106" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="600" letter-spacing="-1.4">
+    Aditya Kumar
+  </text>
+  <text x="56" y="148" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Geist', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400">
+    Software engineer at Swastya AI. Building web apps and dev tools.
+  </text>
+
+  <!-- Right: Minimal metadata block with single green accent -->
+  <circle cx="904" cy="86" r="5" fill="#22C55E"/>
+  <text x="920" y="91" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14" font-weight="500">
+    Swastya AI
+  </text>
+  <text x="900" y="122" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14">
+    Hyderabad, India
+  </text>
+  <text x="900" y="152" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5">
+    adityakumardev.com
+  </text>
+</svg>
