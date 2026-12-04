@@ -6,7 +6,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-24292F?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://leetcode.com/u/adityak03/">
-    <img src="https://img.shields.io/badge/LeetCode-24292F?style=flat&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LeetCode-24292F?style=flat&logo=leetcode&logoColor=white" alt="LeetCode" />
   </a>
   <a href="https://adityakumardev.com">
     <img src="https://img.shields.io/badge/adityakumardev.com-24292F?style=flat&logo=vercel&logoColor=white" alt="Portfolio" />
@@ -17,17 +17,7 @@
 
 Software engineer at Swastya AI, based in Hyderabad.
 
-Most of what I build starts as a tool I want to use myself, from video cutters and PDF parsers to open source cloud storage and custom search. Outside product work, I practice DSA on [LeetCode](https://leetcode.com/u/adityak03/) and push solutions to [neetcode-submissions](https://github.com/roguezox/neetcode-submissions).
-
-<p>
-  <a href="https://leetcode.com/u/adityak03/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/adityak03?theme=dark&font=Inter&ext=heatmap" />
-      <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/adityak03?theme=light&font=Inter&ext=heatmap" />
-      <img src="https://leetcard.jacoblin.cool/adityak03?theme=dark&font=Inter&ext=heatmap" alt="adityak03 LeetCode stats and heatmap" width="520" />
-    </picture>
-  </a>
-</p>
+Most of what I build starts as a tool I want to use myself, from AI video cutters and PDF parsers to open source cloud storage and custom search. Almost everything below is deployed and live to try.
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-24292F?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
