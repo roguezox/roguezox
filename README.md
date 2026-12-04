@@ -3,14 +3,18 @@
 </p>
 
 <p align="center">
+  <a href="https://adityakumardev.com">
+    <img src="https://img.shields.io/badge/Portfolio-adityakumardev.com-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/aditya-kumar03">
+    <img src="https://img.shields.io/badge/LinkedIn-aditya--kumar03-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://x.com/adityakumar__">
     <img src="https://img.shields.io/badge/X-@adityakumar__-0F172A?style=flat-square&logo=x&logoColor=white" alt="X / Twitter" />
   </a>
-  <a href="https://github.com/roguezox?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore-1E293B?style=flat-square&logo=github&logoColor=white" alt="Repositories" />
+  <a href="mailto:adityak03@outlook.com">
+    <img src="https://img.shields.io/badge/Email-adityak03@outlook.com-1E293B?style=flat-square&logo=maildotru&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Swastya_AI-Building-4F46E5?style=flat-square" alt="Swastya AI" />
-  <img src="https://img.shields.io/badge/Hyderabad-India-0F766E?style=flat-square" alt="Hyderabad, India" />
 </p>
 
 ---
