@@ -1,17 +1,48 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Aditya Kumar, Software Engineer at Swastya AI" src="./assets/header-dark.svg" width="100%" />
-</picture>
-
 <p>
-  <a href="https://adityakumardev.com">adityakumardev.com</a> &nbsp;/&nbsp;
-  <a href="https://www.linkedin.com/in/aditya-kumar03">LinkedIn</a> &nbsp;/&nbsp;
-  <a href="https://x.com/adityakumar__">X</a> &nbsp;/&nbsp;
-  <a href="mailto:adityak03@outlook.com">Email</a>
+  <a href="https://x.com/adityakumar__">
+    <img src="https://img.shields.io/badge/%40adityakumar__-24292F?style=flat&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="https://www.linkedin.com/in/aditya-kumar03">
+    <img src="https://img.shields.io/badge/LinkedIn-24292F?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/adityak03/">
+    <img src="https://img.shields.io/badge/LeetCode-24292F?style=flat&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
+  </a>
+  <a href="https://adityakumardev.com">
+    <img src="https://img.shields.io/badge/adityakumardev.com-24292F?style=flat&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
 </p>
 
-### Selected work
+## Hi, I'm Aditya 👋
+
+Software engineer at Swastya AI, based in Hyderabad.
+
+Most of what I build starts as a tool I want to use myself, from video cutters and PDF parsers to open source cloud storage and custom search. Outside product work, I practice DSA on [LeetCode](https://leetcode.com/u/adityak03/) and push solutions to [neetcode-submissions](https://github.com/roguezox/neetcode-submissions).
+
+<p>
+  <a href="https://leetcode.com/u/adityak03/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/adityak03?theme=dark&font=Inter&ext=heatmap" />
+      <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/adityak03?theme=light&font=Inter&ext=heatmap" />
+      <img src="https://leetcard.jacoblin.cool/adityak03?theme=dark&font=Inter&ext=heatmap" alt="adityak03 LeetCode stats and heatmap" width="520" />
+    </picture>
+  </a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-24292F?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-24292F?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-24292F?style=flat&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Python-24292F?style=flat&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Kotlin-24292F?style=flat&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Gemini-24292F?style=flat&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Prisma-24292F?style=flat&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/Supabase-24292F?style=flat&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Docker-24292F?style=flat&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Tailwind-24292F?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+</p>
+
+## Featured
 
 <table>
   <tr>
@@ -53,14 +84,8 @@
 </table>
 
 <sub>
-  <strong>Also:</strong>
+  <strong>More:</strong>
   <a href="https://github.com/roguezox/JsonFormatter">JsonFormatter</a> (<a href="https://json-formatter-neon.vercel.app">live</a>) ·
   <a href="https://github.com/roguezox/Sneaker-Collectible">Sneaker-Collectible</a> (<a href="https://sneaker-collectible.vercel.app">live</a>) ·
   <a href="https://github.com/roguezox/neetcode-submissions">neetcode-submissions</a>
-</sub>
-
-<br />
-
-<sub>
-  <strong>Stack:</strong> TypeScript · Python · Kotlin · Next.js · React · Tailwind · Prisma · Supabase · Docker
 </sub>
